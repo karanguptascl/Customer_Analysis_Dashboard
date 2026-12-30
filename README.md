@@ -1,4 +1,4 @@
-# Customer Analysis Dashboard
+# Customer_Analysis_Dashboard
 ## Project by Karan Gupta - Data Analyst
 
 Tools Used: Excel, Power BI, SQL
